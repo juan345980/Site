@@ -51,3 +51,15 @@ aside {
 .peinture {
     width: 81%;
 }
+
+.btn {
+    border: 2px solid cyan;
+    background-color: cyan;
+    transition: all ease-in-out 0.2s;
+    padding: 15px;
+}
+
+.btn:hover {
+    background-color: white;
+    border: dashed 2px cyan;
+}
