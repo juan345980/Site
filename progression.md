@@ -9,6 +9,8 @@ mise à jour du menu et création et remplisage de la nouvelle page(Nourriture d
 Création de les pages accès à l'endroit et hotels, début du repmlisage de la page.
 ## deuxième commit
 Remplisage de la page hotels et continuation de la page acces.
+## troisième commit 
+Ajout de deux hotels dans la page hotels et ajout d'un pre excesivement grand.
 
 
 
